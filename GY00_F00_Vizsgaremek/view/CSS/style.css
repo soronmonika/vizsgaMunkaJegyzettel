@@ -1,0 +1,38 @@
+body{
+  background-color: #aa6faf;
+}
+
+#bevetel{
+  width: 100%;
+  padding: 20px;
+  background-color: rgb(166, 107, 221);
+  border-radius: 10px;
+  position: static;
+  margin: 0;
+}
+
+#kiadas{
+  width: 100%;
+  padding: 20px;
+  background-color: rgb(221, 122, 224);
+  border-radius: 10px;
+  position: static;
+  margin: 0;
+}
+
+#osszesito{
+  width: 100%;
+  padding: 20px;
+  background-color: rgb(209, 124, 212);
+  border-radius: 10px;
+  margin: 0;
+}
+
+input{
+  text-align: right;
+}
+
+#OsszKiadasReszlet{
+  text-indent: 50px;
+}
+

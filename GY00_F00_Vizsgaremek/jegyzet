@@ -1,0 +1,72 @@
+  <div class="container my-4">
+    <div class="row">
+      <div class="col-12">
+        <h1>Táblák megjelenítése</h1>
+
+
+
+        <h2 class="mt-5">Kiadás tábla</h2>
+        <table class="table table-striped my-4">
+          <thead class="table-danger">
+            <tr>
+              <th>Dátum</th>
+              <th>Összeg</th>
+              <th>Kategória</th>
+              <th>Csoportorsítás</th>
+              <th>Módosítás</th>
+              <th>Törlés</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <?php
+            for ($i = 0; $i < count($KiadasokLista); $i++) {
+              echo ("<tr>");
+              echo ("<td>" . $KiadasokLista[$i]->getDatum() .  "</td>");
+              echo ("<td>" . $KiadasokLista[$i]->getOsszeg() . "Ft</td>");
+              echo ("<td>" . $KiadasokLista[$i]->getNev() .  "</td>");
+              echo ("<td>" . $KiadasokLista[$i]->getCsoportositas() .  "</td>");
+            }
+            ?>
+          </tbody>
+        </table>
+
+        <div class="col-12">
+          <h1>Táblák megjelenítése</h1>
+
+          <h2>Bevétel tábla</h2>
+          <?php
+          if ($error != "") {
+            print("h2 style='color:red;'>" . $error . "</h2>");
+          }
+          ?>
+
+          <table class="table table-striped my-4">
+            <thead class="table-warning">
+              <tr>
+                <th>Kategória</th>
+                <th>Összeg</th>
+                <th>Csoportorsítás</th>
+                <th>Dátum</th>
+                <th>Módosítás</th>
+                <th>Törlés</th>
+              </tr>
+
+            </thead>
+
+            <tbody>
+              <?php
+
+              ?>
+            </tbody>
+          </table>
+
+
+        </div>
+        <form action="../controller/controller.php" method="post" class="my-3">
+          <input type="hidden" name="Mentes" value="ReszletekCSV">
+          <button type="submit" name="Letöltés" value="ReszletekCSV" class="btn btn-danger">Részletek letöltése (CSV)</button>
+        </form>
+      </div>
+
+    </div>
